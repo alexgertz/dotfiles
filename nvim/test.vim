@@ -6,5 +6,4 @@ nmap <silent> <F2> :TestLast<CR>
 " cmap <silent> :tv :TestVisit<CR>
 
 let test#strategy = 'shtuff'
-let g:shtuff_receiver = 'php-tests-runner'
 let g:test#preserve_screen = 1
